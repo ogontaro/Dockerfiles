@@ -13,7 +13,7 @@ variables:
 test-image-buildable:
   stage: build
   image:
-    name: gcr.io/kaniko-project/executor:debug
+    name: ghcr.io/osscontainertools/kaniko:debug
     entrypoint: [""]
   script:
     - set eux
@@ -46,7 +46,7 @@ test-image-buildable:
 build-image_and_push:
   stage: deploy
   image:
-    name: gcr.io/kaniko-project/executor:debug
+    name: ghcr.io/osscontainertools/kaniko:debug
     entrypoint: [""]
   script:
     - set eux
